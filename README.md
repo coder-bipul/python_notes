@@ -1,2 +1,2 @@
-# python
-Created new repo to store the notes of python course.
+# Assignments
+Here I have stored all the required assignments and notes related to python. 
