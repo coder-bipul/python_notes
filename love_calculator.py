@@ -9,3 +9,4 @@ elif love_score>35 and love_score<75:
     print("you can try")
 else:
     print("true love")
+print("thankyou for playing")
